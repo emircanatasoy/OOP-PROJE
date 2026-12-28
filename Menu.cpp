@@ -1,7 +1,6 @@
 // Gorev sorumlusu: Emircan Atasoy
 // Tarih: 27.12.2026
 // Gorev: Kullanici ve menu islemleri
-// Ilk taslak: ChatGPT
 #include "Menu.h"
 #include <stdexcept>
 using namespace std;

@@ -1,7 +1,6 @@
 // Gorev sorumlusu: Fatih Simsek
 // Tarih: 27.12.2026
 // Gorev: Ders kaydi, ders birakma ve kredi kontrolu
-// Ilk taslak: ChatGPT
 #include "Department.h"
 #include "User.h"
 #include "Student.h"
