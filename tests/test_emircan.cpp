@@ -6,8 +6,6 @@
 #include <sstream>
 #include <stdexcept>
 #include <string>
-// Git Bash: g++ -std=c++11 -Isrc src/[A-Z]*.cpp tests/test_emircan.cpp -o testler
-// main.cpp uygulamaya aittir, testlere eklemeyin.
 #include "User.h"
 #include "Menu.h"
 #include "Instructor.h"
