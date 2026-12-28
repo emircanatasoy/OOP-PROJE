@@ -1,7 +1,6 @@
 // Görev sorumlusu: Lütfullah Özbek
 // Tarih: 27.12.2026
 // Görev: Sınav, ödev, proje ve not doğrulama
-// İlk taslak: ChatGPT
 #ifndef PROJECT_H
 #define PROJECT_H
 #include <string>
