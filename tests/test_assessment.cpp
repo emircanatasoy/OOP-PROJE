@@ -1,7 +1,6 @@
 // Görev sorumlusu: Lütfullah Özbek
 // Tarih: 27.12.2026
 // Görev: Değerlendirme class'larının testi
-// İlk taslak: Claude
 #include "Exam.h"
 #include "Homework.h"
 #include "Project.h"
